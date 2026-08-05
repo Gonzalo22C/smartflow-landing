@@ -1,5 +1,3 @@
-console.log("Iniciado Correctamente");
-
 // ========================================
 // VARIABLES
 // ========================================
@@ -8,7 +6,13 @@ console.log("Iniciado Correctamente");
 // ========================================
 // SELECTORES DEL DOM
 // ========================================
+//boton principal del Hero
+const startButton = document.getElementById("start-btn");
 
+// ==========================================
+// COMPROBACIONES
+// ==========================================
+console.log(startButton);
 
 // ========================================
 // EVENTOS
@@ -23,3 +27,4 @@ console.log("Iniciado Correctamente");
 // ========================================
 // INICIALIZACIÓN
 // ========================================
+console.log("Fluya iniciado correctamente.");
