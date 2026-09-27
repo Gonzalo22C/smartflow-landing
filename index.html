@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fluya</title>
+    <title>Fluya | Automatización </title>
+    <meta name="description" content="Automatiza procesos, organiza tu información y mejora la atención a tus clientes con Fluya.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,176 +19,195 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
     <!-- ========== HEADER ========== -->
     <header class="header">
         <div class="container navbar">
             <div class="logo">Fluya</div>
 
-            <nav class="nav-menu">
-                <a href="#">Inicio</a>
-                <a href="#">Servicios</a>
-                <a href="#">Contacto</a>
+            <nav class="nav-menu" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
             </nav>
         </div>
     </header>
 
     <!-- ========== HERO ========== -->
-    <section class="hero">
-        <div class="container hero-content">
-            <!-- Hero - Left (texto / CTA) -->
-            <div class="hero-text">
-                <h1>Haz que tu negocio <span>fluya</span> mejor.</h1>
+    <main id="contenido" tabindex="-1">
+        <section class="hero" id="inicio" aria-labelledby="hero-title" tabindex="-1">
+            <div class="container hero-content">
+                <!-- Hero - Left (texto / CTA) -->
+                <div class="hero-text">
+                    <h1 id="hero-title">Haz que tu negocio <span>fluya</span> mejor.</h1>
 
-                <p>Automatiza procesos, organiza tu información y transforma la manera en que atiendes a tus clientes con herramientas digitales modernas.</p>
+                    <p>Automatiza procesos, organiza tu información y transforma la manera en que atiendes a tus clientes con herramientas digitales modernas.</p>
 
-                <div class="hero-buttons">
-                    <a 
-                        href="#"
-                        class="btn-primary"
-                        id="start-btn">
-                        
-                        Comenzar ahora
-                    
-                    </a>
-                    <a href="#" class="btn-secondary">Ver cómo funciona</a>
+                    <div class="hero-buttons">
+                        <a
+                            href="#contacto"
+                            class="btn-primary"
+                            id="start-btn">
+
+                            Comenzar ahora
+
+                        </a>
+                        <a href="#como-funciona" class="btn-secondary">Ver cómo funciona</a>
+                    </div>
+                </div>
+
+                <!-- Hero - Right (imagen) -->
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Panel con gráficos de análisis de datos" decoding="async" fetchpriority="high">
                 </div>
             </div>
+        </section>
 
-            <!-- Hero - Right (imagen) -->
-            <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" alt="Dashboard">
+        <!-- ========== TOOLS STRIP ========== -->
+        <section class="tools-strip" aria-labelledby="tools-title">
+            <div class="container">
+                <h2 class="tools-title" id="tools-title">Herramientas que impulsan la automatización</h2>
+                <ul class="tools-list" role="list">
+                    <li>n8n</li>
+                    <li>Make</li>
+                    <li>WhatsApp</li>
+                    <li>Google Sheets</li>
+                    <li>Gmail</li>
+                    <li>Slack</li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========== TOOLS STRIP ========== -->
-    <section class="tools-strip">
-        <div class="container">
-            <p class="tools-title">Herramientas que impulsan la automatización</p>
-            <div class="tools-list">
-                <span>n8n</span>
-                <span>Make</span>
-                <span>WhatsApp</span>
-                <span>Google Sheets</span>
-                <span>Gmail</span>
-                <span>Slack</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== BENEFITS ========== -->
-    <section class="benefits">
-        <div class="container">
-            <div class="section-title">
-                <span>Beneficios</span>
-                <h2>Todo lo que necesitas para crecer</h2>
-                <p>Soluciones modernas diseñadas para automatizar procesos y mejorar la organización digital.</p>
-            </div>
-
-            <div class="benefits-grid">
-                <!-- Card 1 -->
-                <div class="benefit-card">
-                    <div class="benefit-icon">⚡</div>
-                    <h3>Automatización inteligente</h3>
-                    <p>Elimina tareas repetitivas y ahorra tiempo con procesos automáticos.</p>
+        <!-- ========== BENEFITS ========== -->
+        <section class="benefits" id="servicios" aria-labelledby="benefits-title" tabindex="-1">
+            <div class="container">
+                <div class="section-title">
+                    <span>Beneficios</span>
+                    <h2 id="benefits-title">Todo lo que necesitas para crecer</h2>
+                    <p>Soluciones modernas diseñadas para automatizar procesos y mejorar la organización digital.</p>
                 </div>
 
-                <!-- Card 2 -->
-                <div class="benefit-card">
-                    <div class="benefit-icon">📊</div>
-                    <h3>Organización centralizada</h3>
-                    <p>Gestiona toda tu información desde un solo lugar.</p>
-                </div>
+                <div class="benefits-grid">
+                    <!-- Card 1 -->
+                    <div class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">⚡</div>
+                        <h3>Automatización inteligente</h3>
+                        <p>Elimina tareas repetitivas y ahorra tiempo con procesos automáticos.</p>
+                    </div>
 
-                <!-- Card 3 -->
-                <div class="benefit-card">
-                    <div class="benefit-icon">💬</div>
-                    <h3>Atención automatizada</h3>
-                    <p>Responde clientes más rápido mediante flujos automáticos.</p>
-                </div>
+                    <!-- Card 2 -->
+                    <div class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">📊</div>
+                        <h3>Organización centralizada</h3>
+                        <p>Gestiona toda tu información desde un solo lugar.</p>
+                    </div>
 
-                <!-- Card 4 -->
-                <div class="benefit-card">
-                    <div class="benefit-icon">🔗</div>
-                    <h3>Integraciones modernas</h3>
-                    <p>Conecta herramientas digitales sin complicaciones técnicas.</p>
+                    <!-- Card 3 -->
+                    <div class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">💬</div>
+                        <h3>Atención automatizada</h3>
+                        <p>Responde clientes más rápido mediante flujos automáticos.</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">🔗</div>
+                        <h3>Integraciones modernas</h3>
+                        <p>Conecta herramientas digitales sin complicaciones técnicas.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========== WORKFLOW ========== -->
-    <section class="workflow">
-        <div class="container">
-            <div class="section-title">
-                <span>Cómo funciona</span>
-                <h2>Así funciona el flujo automático</h2>
-                <p>Desde que el cliente envía información hasta la respuesta automática.</p>
+        <!-- ========== WORKFLOW ========== -->
+        <section class="workflow" id="como-funciona" aria-labelledby="workflow-title" tabindex="-1">
+            <div class="container">
+                <div class="section-title">
+                    <span>Cómo funciona</span>
+                    <h2 id="workflow-title">Así funciona el flujo automático</h2>
+                    <p>Desde que el cliente envía información hasta la respuesta automática.</p>
+                </div>
+
+                <div class="workflow-grid">
+                    <!-- Step 1 -->
+                    <div class="workflow-card">
+                        <div class="workflow-number">1</div>
+                        <h3>Cliente envía información</h3>
+                        <p>Completa un formulario fácilmente desde la página web.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="workflow-card">
+                        <div class="workflow-number">2</div>
+                        <h3>Fluya procesa automáticamente</h3>
+                        <p>La información se organiza sin intervención manual.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="workflow-card">
+                        <div class="workflow-number">3</div>
+                        <h3>Datos organizados</h3>
+                        <p>Todo queda centralizado y listo para seguimiento.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="workflow-card">
+                        <div class="workflow-number">4</div>
+                        <h3>Confirmación automática</h3>
+                        <p>El cliente recibe respuesta inmediata por WhatsApp o correo.</p>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="workflow-grid">
-                <!-- Step 1 -->
-                <div class="workflow-card">
-                    <div class="workflow-number">1</div>
-                    <h3>Cliente envía información</h3>
-                    <p>Completa un formulario fácilmente desde la página web.</p>
+        <!-- ========== CONTACT ========== -->
+        <section class="contact" id="contacto" aria-labelledby="contact-title" tabindex="-1">
+            <div class="container">
+                <div class="section-title">
+                    <span>Contacto</span>
+                    <h2 id="contact-title">Comienza hoy mismo</h2>
+                    <p>Cuéntanos sobre tu negocio y te ayudaremos a automatizarlo.</p>
                 </div>
 
-                <!-- Step 2 -->
-                <div class="workflow-card">
-                    <div class="workflow-number">2</div>
-                    <h3>Fluya procesa automáticamente</h3>
-                    <p>La información se organiza sin intervención manual.</p>
-                </div>
+                <form class="contact-form" id="contact-form" aria-labelledby="contact-title" aria-describedby="contact-notice">
+                    <p class="form-notice" id="contact-notice">El envío todavía no está disponible. Puedes revisar tus datos, pero este formulario no los envía ni los guarda. Los campos marcados como obligatorios deben completarse.</p>
+                    <noscript><p class="form-notice">Activa JavaScript para revisar el formulario. No se enviará ningún dato.</p></noscript>
+                    <fieldset id="contact-fields" disabled>
+                        <legend class="visually-hidden">Datos de contacto y mensaje</legend>
+                        <div class="form-group">
+                            <label for="full-name">Nombre completo <span>(obligatorio)</span></label>
+                            <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Tu nombre" minlength="2" maxlength="100" required aria-describedby="full-name-error">
+                            <p class="field-error" id="full-name-error" hidden></p>
+                        </div>
 
-                <!-- Step 3 -->
-                <div class="workflow-card">
-                    <div class="workflow-number">3</div>
-                    <h3>Datos organizados</h3>
-                    <p>Todo queda centralizado y listo para seguimiento.</p>
-                </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico <span>(obligatorio)</span></label>
+                            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="nombre@ejemplo.com" maxlength="254" required aria-describedby="email-error">
+                            <p class="field-error" id="email-error" hidden></p>
+                        </div>
 
-                <!-- Step 4 -->
-                <div class="workflow-card">
-                    <div class="workflow-number">4</div>
-                    <h3>Confirmación automática</h3>
-                    <p>El cliente recibe respuesta inmediata por WhatsApp o correo.</p>
-                </div>
+                        <div class="form-group">
+                            <label for="business-type">Tipo de negocio <span>(opcional)</span></label>
+                            <input id="business-type" name="businessType" type="text" placeholder="Por ejemplo, una tienda" maxlength="120" aria-describedby="business-type-error">
+                            <p class="field-error" id="business-type-error" hidden></p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje <span>(obligatorio)</span></label>
+                            <p class="field-hint" id="message-hint">Entre 10 y 2000 caracteres.</p>
+                            <textarea id="message" name="message" placeholder="Cuéntanos qué procesos te gustaría automatizar..." minlength="10" maxlength="2000" required aria-describedby="message-hint message-error"></textarea>
+                            <p class="field-error" id="message-error" hidden></p>
+                        </div>
+
+                        <button type="submit" class="btn-primary" id="review-button">Revisar mensaje</button>
+                    </fieldset>
+                    <p class="form-status" id="form-status" role="status" aria-atomic="true"></p>
+                </form>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========== CONTACT ========== -->
-    <section class="contact" id="contacto">
-        <div class="container">
-            <div class="section-title">
-                <span>Contacto</span>
-                <h2>Comienza hoy mismo</h2>
-                <p>Cuéntanos sobre tu negocio y te ayudaremos a automatizarlo.</p>
-            </div>
-
-            <form class="contact-form">
-                <div class="form-group">
-                    <input type="text" placeholder="Nombre completo" required>
-                </div>
-
-                <div class="form-group">
-                    <input type="email" placeholder="Correo electrónico" required>
-                </div>
-
-                <div class="form-group">
-                    <input type="text" placeholder="Tipo de negocio">
-                </div>
-
-                <div class="form-group">
-                    <textarea placeholder="Cuéntanos qué procesos te gustaría automatizar..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn-primary">Enviar mensaje</button>
-            </form>
-        </div>
-    </section>
+    </main>
 
     <!-- ========== FOOTER ========== -->
     <footer class="footer">
@@ -197,33 +219,34 @@
 
             <div class="footer-links">
                 <h3>Servicios</h3>
-                <a href="#">Automatización</a>
-                <a href="#">Integraciones</a>
-                <a href="#">WhatsApp Business</a>
-                <a href="#">Consultoría</a>
+                <a href="#servicios">Automatización</a>
+                <a href="#servicios">Integraciones</a>
+                <a href="#como-funciona">WhatsApp Business</a>
+                <a href="#contacto">Consultoría</a>
             </div>
 
             <div class="footer-links">
                 <h3>Empresa</h3>
-                <a href="#">Sobre nosotros</a>
-                <a href="#">Blog</a>
-                <a href="#">Casos de éxito</a>
-                <a href="#">Contacto</a>
+                <span>Sobre nosotros <small>(próximamente)</small></span>
+                <span>Blog <small>(próximamente)</small></span>
+                <span>Casos de éxito <small>(próximamente)</small></span>
+                <a href="#contacto">Contacto</a>
             </div>
 
             <div class="footer-links">
                 <h3>Legal</h3>
-                <a href="#">Privacidad</a>
-                <a href="#">Términos de uso</a>
+                <span>Privacidad <small>(próximamente)</small></span>
+                <span>Términos de uso <small>(próximamente)</small></span>
             </div>
         </div>
 
         <div class="container footer-bottom">
             <p>© 2026 Fluya. Todos los derechos reservados.</p>
             <div class="socials">
-                <a href="#">LinkedIn</a>
-                <a href="#">Twitter</a>
-                <a href="#">Instagram</a>
+                <span>LinkedIn</span>
+                <span>Twitter</span>
+                <span>Instagram</span>
+                <small>Próximamente</small>
             </div>
         </div>
     </footer>
