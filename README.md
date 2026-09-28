@@ -6,7 +6,7 @@ Landing responsive sobre automatización para negocios. HTML, CSS y JavaScript v
 
 - `index.html`: navegación, hero, tecnologías, beneficios, proceso, formulario y footer.
 - `css/style.css`: variables, componentes, estados, animación y responsive.
-- `js/script.js`: inicialización del formulario y animación de tecnologías, aisladas en funciones dentro de una IIFE.
+- `js/script.js`: ajuste del offset de la cabecera, inicialización del formulario y animación de tecnologías, aislados en funciones dentro de una IIFE.
 - `assets/images/` y `assets/icons/`: carpetas actualmente vacías. La imagen se carga desde Unsplash, la fuente desde Google Fonts y los iconos son emojis decorativos.
 
 ## Vista local
@@ -46,8 +46,9 @@ Objetivo: WCAG 2.2 AA. Estas medidas no equivalen a una certificación; falta la
 - Navegación por enlaces nativos y orden de tabulación natural, sin `tabindex` positivos.
 - Labels visibles, `autocomplete`, campos obligatorios/opcionales identificados y errores enlazados mediante `aria-describedby` y `aria-invalid`.
 - Una sola región `role="status"` (anuncio polite implícito) para el resultado. Los errores individuales no son regiones live.
-- Foco visible y espacio para anclas. La cabecera deja de ser sticky en pantallas estrechas o bajas para evitar ocultar el foco.
-- Navegación y botones con altura mínima de 44 px; enlaces del footer de al menos 24 px.
+- Foco visible y espacio para anclas. La cabecera permanece sticky en todos los breakpoints; un ResizeObserver mantiene el scroll-padding según su altura real (con valores CSS de respaldo sin JavaScript). Los controles añaden 8 px para dar espacio al foco, sin duplicar el offset de las secciones.
+- Navegación, botones y enlaces del footer con altura mínima de 44 px. El footer enlaza una vez a cada destino útil e incluye “↑ Volver arriba”.
+- El hero conserva su altura basada en contenido, sin unidades de viewport. Se eliminó la regla de altura de ventana que alternaba la posición del header.
 - Grillas adaptables, ajuste de textos largos, navegación que permite varias filas y textarea redimensionable verticalmente.
 - Entrada de tecnologías de 6 px durante 0,8 segundos al verse por primera vez. No se repite, no oculta contenido y funciona como mejora opcional.
 - `prefers-reduced-motion: reduce` elimina animaciones, transiciones y desplazamiento suave.
@@ -99,7 +100,7 @@ Pendiente de verificar manualmente, porque no hubo navegador disponible en la se
 ## Pendientes fuera de esta fase
 
 - Elegir e implementar el destino real de contacto y sus respuestas de servidor.
-- Proporcionar URLs y contenidos reales para empresa, blog, casos de éxito, páginas legales y redes. Por ahora se muestran como “próximamente”, sin enlaces vacíos ni destinos inventados.
+- Proporcionar URLs y contenidos reales para empresa, blog, casos de éxito, páginas legales y redes si se incorporan en una fase futura. Se retiraron los bloques “próximamente” del footer.
 - Validar visualmente y con lector de pantalla antes de publicar.
 
 No se ha realizado ningún commit en esta fase.

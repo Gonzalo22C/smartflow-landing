@@ -1,6 +1,21 @@
 "use strict";
 
 (() => {
+    // Un único offset para anclas y foco, incluso si la navegación ocupa varias filas.
+    function initHeaderOffset() {
+        const header = document.querySelector(".header");
+        if (!header) return;
+        const updateHeight = () => {
+            document.documentElement.style.setProperty("--header-height", `${header.getBoundingClientRect().height}px`);
+        };
+        updateHeight();
+        if ("ResizeObserver" in window) {
+            new ResizeObserver(updateHeight).observe(header);
+        } else {
+            window.addEventListener("resize", updateHeight);
+        }
+    }
+
     // Una entrada breve cuando la franja se ve por primera vez, sin bucles.
     function initTechnologyMotion() {
         const strip = document.querySelector(".tools-list");
@@ -125,6 +140,7 @@
         fieldset.disabled = false;
     }
 
+    initHeaderOffset();
     initContactForm();
     initTechnologyMotion();
 })();
